@@ -377,7 +377,7 @@ wheels = [
 
 [[package]]
 name = "bthome-ble"
-version = "3.25.0"
+version = "3.27.0"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "bluetooth-data-tools" },
@@ -386,9 +386,9 @@ dependencies = [
     { name = "habluetooth" },
     { name = "sensor-state-data" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/ce/b8/f725d5c8980131fd7ec74f52ca3ba089305ceaf9977de8e5432462a4fe72/bthome_ble-3.25.0.tar.gz", hash = "sha256:f2addbe1c3df8832c43f98f17554c8a4936124f1e589b945b960acc5037103bd", size = 19033, upload-time = "2026-10-27T05:53:15.869Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/62/46/0ffcefd278eb914b42395e5e78d9fa1049013ca195d94a3deaea20e3a51f/bthome_ble-3.27.0.tar.gz", hash = "sha256:7c59aa8c465495045e1d08a004a320823317abbe4415567023605d8ceb39bbb9", size = 19135, upload-time = "2026-11-26T02:50:57.719Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/6e/d1/54fadca4515d505ea3d41db6145b9c7305668727bcb18b2253fbbcfd382e/bthome_ble-3.25.0-py3-none-any.whl", hash = "sha256:cfec38f9113438649563d528774a3fe7cf8d765ba15c20916dce56354750e1cc", size = 19467, upload-time = "2026-10-27T05:53:14.698Z" },
+    { url = "https://files.pythonhosted.org/packages/7a/7a/d9d8b281a8e16d7ce50f980ade166f1960f08bbc090a63c885d25283777e/bthome_ble-3.27.0-py3-none-any.whl", hash = "sha256:10d8296d952050d4ec138699b92bf8dbc3275e7d06348e3818e46c434f590895", size = 19549, upload-time = "2026-11-26T02:50:56.442Z" },
 ]
 
 [[package]]
