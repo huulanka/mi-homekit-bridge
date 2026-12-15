@@ -1619,7 +1619,7 @@ wheels = [
 
 [[package]]
 name = "xiaomi-ble"
-version = "1.22.1"
+version = "1.26.0"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "aiohttp" },
@@ -1633,9 +1633,9 @@ dependencies = [
     { name = "pycryptodomex" },
     { name = "sensor-state-data" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/bb/80/aab66584808efede912c485f016be70814aeace308eb4756bd38f6ec3ff8/xiaomi_ble-1.22.1.tar.gz", hash = "sha256:978e608cbb6ad91fb64ed43346847acf05db42918ebbc212a4a6f4754b037958", size = 33883, upload-time = "2026-11-14T20:47:03.09Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/ee/f8/bde37f1924ce682a92d28646be9a62860539444637b11c5b4f4b3d721275/xiaomi_ble-1.26.0.tar.gz", hash = "sha256:c071567fbaecb94741215db734b457b5e28198faac31745f99d554d9f1e71e9e", size = 34839, upload-time = "2026-12-11T20:49:12.195Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/57/2d/6a967e1bd13c9927d1eb0970590c3254e815d28194afda36f40693ee8d3c/xiaomi_ble-1.22.1-py3-none-any.whl", hash = "sha256:b48a8bd69d456226dad0c46a1d13af628098324eabf62ecc7c1c187763199fde", size = 34278, upload-time = "2026-11-14T20:47:01.848Z" },
+    { url = "https://files.pythonhosted.org/packages/56/62/5c5163fde0517ade0129742675c629d07398e7944188412ebd8acf312543/xiaomi_ble-1.26.0-py3-none-any.whl", hash = "sha256:46da4dad8659773d7c6a0585bdba030710c372433b9e8ffdca33b4e727400d0d", size = 35183, upload-time = "2026-12-11T20:49:11.058Z" },
 ]
 
 [[package]]
