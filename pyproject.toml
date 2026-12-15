@@ -20,7 +20,7 @@ dependencies = [
     "bleak>=3.0.2,<4",
     "bthome-ble>=3.25.0,<4",
     "habluetooth>=7.1.2,<8",
-    "hap-python[qrcode]>=5.0.0,<6",
+    "hap-python[qrcode]>=5.0.0,<7",
     "xiaomi-ble>=1.21.2,<2",
 ]
 
